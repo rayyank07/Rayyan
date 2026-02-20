@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Armnum
+comment1.params=n
+comment1.target=Armnum(int)
+comment2.params=i
+comment2.target=int\ sum_pow(int)
+comment3.params=
+comment3.target=void\ isarmstrong()
+comment4.params=args
+comment4.target=void\ main(java.lang.String[])
+numComments=5

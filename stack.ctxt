@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=stack
+comment1.params=n
+comment1.target=stack(int)
+comment2.params=n
+comment2.target=void\ push(int)
+comment3.params=
+comment3.target=int\ pop()
+numComments=4

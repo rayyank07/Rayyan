@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=fact
+comment1.params=n
+comment1.target=void\ case1(double)
+comment2.params=n
+comment2.target=double\ fact(double)
+comment3.params=n\ x
+comment3.target=void\ case2(double,\ double)
+comment4.params=n\ x
+comment4.target=void\ case3(double,\ double)
+numComments=5
